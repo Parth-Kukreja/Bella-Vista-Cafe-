@@ -1,0 +1,6 @@
+{
+  "name": "BellaVista Cafe & Skybar",
+  "description": "Rooftop cafe and skybar on the 6th floor of Narang Towers, Civil Lines, Nagpur — serving North Indian grills, wood-fired pizzas, handmade dim sums, and craft cocktails until 1:00 AM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

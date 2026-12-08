@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BellaVista Cafe &amp; Skybar | Civil Lines, Nagpur</title>
+    <meta name="description" content="Rooftop cafe and skybar on the 6th floor of Narang Towers, Civil Lines, Nagpur — serving North Indian grills, wood-fired pizzas, handmade dim sums, and craft cocktails until 1:00 AM." />
+    <meta property="og:title" content="BellaVista Cafe &amp; Skybar | Civil Lines, Nagpur" />
+    <meta property="og:description" content="Rooftop cafe and skybar on the 6th floor of Narang Towers, Civil Lines, Nagpur — open daily until 1:00 AM." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/sections.css" />
+  </head>
+  <body>
+    <header class="site-header" data-site-header>
+      <div class="site-header__inner">
+        <div>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+              <path d="M0 1H20M0 7H20M0 13H20" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <span>Menu</span>
+          </button>
+          <nav class="header-nav" aria-label="Primary navigation">
+            <a class="header-nav__link" href="./html/menu.html">Menus</a>
+            <a class="header-nav__link" href="./html/story.html">Story</a>
+            <a class="header-nav__link" href="./html/visit.html">Visit</a>
+            <a class="header-nav__link" href="./html/reservations.html">Reservations</a>
+          </nav>
+        </div>
+
+        <a class="brand-wordmark" href="./index.html" aria-label="BellaVista Cafe and Skybar Home">BellaVista</a>
+
+        <div class="header-actions">
+          <button type="button" class="header-book-btn" data-open-booking>Book a table</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+      <div class="mobile-drawer__top">
+        <span class="brand-wordmark">BellaVista</span>
+        <button type="button" class="mobile-drawer__close" data-mobile-menu-close aria-label="Close navigation menu">Close</button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+        <a class="mobile-drawer__link" href="./index.html" aria-current="page">Home</a>
+        <a class="mobile-drawer__link" href="./html/menu.html">Menus</a>
+        <a class="mobile-drawer__link" href="./html/story.html">Our Story</a>
+        <a class="mobile-drawer__link" href="./html/reservations.html">Reservations</a>
+        <a class="mobile-drawer__link" href="./html/visit.html">Visit &amp; Hours</a>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <p>6th Floor, Narang Towers, Palm Rd, Civil Lines, Nagpur</p>
+        <p>Open daily · 12:00 PM – 1:00 AM · <a href="https://www.instagram.com/bellavistacafenagpur/" target="_blank" rel="noopener noreferrer">@bellavistacafenagpur</a></p>
+      </div>
+    </div>
+
+    <section class="cinema-hero" aria-label="BellaVista Cafe and Skybar opening">
+      <div class="cinema-hero__stage">
+        <div class="cinema-hero__frame">
+          <img
+            class="cinema-hero__img"
+            src="./assets/images/hero-skybar.jpg"
+            alt="Sunset over the open-air rooftop terrace at BellaVista Cafe and Skybar overlooking Civil Lines, Nagpur"
+            width="1600"
+            height="1067"
+            referrerpolicy="no-referrer"
+          />
+          <div class="cinema-hero__scrim">
+            <p class="cinema-hero__script">सभी का स्वागत · All Welcome</p>
+            <h1 class="cinema-hero__quote">“Look across the treetops of Civil Lines. Your evening unfolds six stories above Palm Road.”</h1>
+            <p class="cinema-hero__sub">BellaVista Cafe &amp; Skybar · Narang Towers, Nagpur</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cinema-hero__bar">
+        <span class="cinema-hero__location">6th Floor · Civil Lines · Till 1:00 AM</span>
+        <div class="cinema-hero__links">
+          <a href="./html/menu.html">View menus</a>
+          <span class="cinema-hero__sep" aria-hidden="true">|</span>
+          <button type="button" data-open-booking>Book a table</button>
+        </div>
+        <button type="button" class="listen-btn" data-listen-btn aria-pressed="false" aria-label="Toggle evening rooftop lounge sound">
+          <span class="sound-bars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span data-listen-label>Listen in</span>
+        </button>
+      </div>
+    </section>
+
+    <main>
+      <div class="rule-stack-horizontal" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <section class="manifesto-section">
+        <div class="container">
+          <h2 class="manifesto-headline" data-manifesto>
+            Each evening at BellaVista is a love letter to Nagpur — its shaded Civil Lines boulevards, its unhurried gatherings, its wood-fired plates and twilight pours above the city breeze.
+          </h2>
+
+          <div class="manifesto-grid">
+            <div class="reveal">
+              <figure class="editorial-figure" data-parallax="16">
+                <div class="frame-double">
+                  <div class="frame-double__inner frame-double__inner--4x3">
+                    <img
+                      src="./assets/images/interior-teal-arches.jpg"
+                      alt="Turquoise arched window grilles, quilted tan leather banquettes, and checkered tile flooring inside BellaVista Indoor Cafe Lounge"
+                      width="1080"
+                      height="720"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                  </div>
+                </div>
+                <figcaption class="editorial-caption">
+                  <strong>Above:</strong> The turquoise-arched indoor cafe lounge on the 6th floor of Narang Towers, Civil Lines
+                </figcaption>
+              </figure>
+              <p class="manifesto-prose">
+                By afternoon, sunlight filters through tall arched windows over freshly brewed cardamom chai, espresso, and unhurried lunches. As dusk settles over Collectors Colony, the lanterns flicker to life along the terrace parapet—bringing together families, old friends, and twilight romantics over smoky kebabs, steaming dim sums, and citrus-perfumed cocktails until 1:00 AM.
+              </p>
+            </div>
+
+            <div class="manifesto-right-wrap reveal reveal--delay-2">
+              <figure class="editorial-figure editorial-figure--vertical-caption" data-parallax="-14">
+                <figcaption class="editorial-caption--side">
+                  <strong>Right:</strong> Chilled botanical coolers poured table-side at BellaVista
+                </figcaption>
+                <div class="frame-double frame-double--flex">
+                  <div class="frame-double__inner frame-double__inner--3x4">
+                    <img
+                      src="./assets/images/signature-cooler.jpg"
+                      alt="Fresh watermelon and mint cooler beside the branded BellaVista table caddy"
+                      width="1000"
+                      height="1500"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                  </div>
+                </div>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trio-section">
+        <div class="container">
+          <div class="diamond-divider" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <p class="trio-section__subtitle reveal">Breezy rooftops, hearty plates and twilight pours</p>
+          <h2 class="trio-section__heading reveal reveal--delay-1">Evenings at BellaVista</h2>
+
+          <div class="trio-grid">
+            <a class="trio-card reveal" href="./html/menu.html?category=skybar-drinks">
+              <img
+                src="./assets/images/craft-cocktails.jpg"
+                alt="Crimson skybar coupe cocktail garnished with fresh lime wheels on the BellaVista rooftop"
+                width="1000"
+                height="1500"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="trio-card__scrim">
+                <h3 class="trio-card__title">Skybar &amp; Pours</h3>
+                <p class="trio-card__desc">Nagpur citrus negronis, botanical spritzes &amp; house chai</p>
+              </div>
+            </a>
+
+            <a class="trio-card reveal reveal--delay-1" href="./html/menu.html">
+              <img
+                src="./assets/images/north-indian-feast.jpg"
+                alt="Old-style Butter Chicken, charred Banjara Chicken kebabs, blistered garlic naan, and mint chutney"
+                width="1200"
+                height="900"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="trio-card__scrim">
+                <h3 class="trio-card__title">Kitchen Ledger</h3>
+                <p class="trio-card__desc">North Indian grills, handmade dim sums &amp; wood-fired pizza</p>
+              </div>
+            </a>
+
+            <button type="button" class="trio-card reveal reveal--delay-2" data-open-booking>
+              <img
+                src="./assets/images/skybar-night-sign.jpg"
+                alt="Glowing Bella Vista neon sign above the illuminated rooftop skybar terrace at night"
+                width="1600"
+                height="900"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="trio-card__scrim">
+                <h3 class="trio-card__title">Book a Table</h3>
+                <p class="trio-card__desc">Reserve rooftop tables or cabanas for gatherings large and small</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="narrative-section">
+        <div class="container">
+          <div class="narrative-grid">
+            <div class="narrative-sticky reveal">
+              <div class="rule-double" aria-hidden="true"></div>
+              <p class="kicker">North Indian · Wood-Fired · Oriental</p>
+              <h2 class="narrative-heading">Comfort food made for lingering tables</h2>
+              <div class="narrative-body">
+                <p class="serif-lead">
+                  From the crackle of the charcoal tandoor to the blistering heat of our sourdough deck oven, every plate is built to be passed around the table.
+                </p>
+                <p>
+                  Begin with a steaming bowl of Smoked Chicken Soup or bamboo baskets of Handcrafted Chicken Dim Sums tossed with roasted chilli oil. Share a hickory-kissed BBQ Chicken Pizza before moving into deep, slow-cooked classics—charred Banjara Chicken kebabs, silky Old-Style Butter Chicken, and blistered garlic naan.
+                </p>
+                <p>
+                  Whether you arrive at noon for quiet coffee or settle in at ten for a celebratory feast, our kitchen runs generously until past midnight.
+                </p>
+              </div>
+              <div class="narrative-actions">
+                <a class="btn btn--primary" href="./html/menu.html">View menus</a>
+                <button type="button" class="btn btn--secondary" data-open-booking>Book a table</button>
+              </div>
+            </div>
+
+            <div class="narrative-gallery">
+              <figure class="editorial-figure reveal">
+                <div class="frame-double">
+                  <div class="frame-double__inner frame-double__inner--4x3">
+                    <img
+                      src="./assets/images/north-indian-feast.jpg"
+                      alt="Hammered brass bowl of Butter Chicken alongside Banjara Chicken skewers and garlic naan"
+                      width="1200"
+                      height="900"
+                      loading="lazy"
+                      referrerpolicy="no-referrer"
+                    />
+                  </div>
+                </div>
+                <figcaption class="editorial-caption">
+                  <strong>Above:</strong> Charred Banjara Chicken, velvety Butter Chicken, and mint-coriander chutney
+                </figcaption>
+              </figure>
+
+              <div class="narrative-gallery__pair">
+                <figure class="editorial-figure reveal">
+                  <div class="frame-double">
+                    <div class="frame-double__inner frame-double__inner--4x3">
+                      <img
+                        src="./assets/images/pizza-dimsums.jpg"
+                        alt="Blistered wood-fired BBQ chicken pizza beside steaming bamboo basket of handmade dim sums"
+                        width="1200"
+                        height="900"
+                        loading="lazy"
+                        referrerpolicy="no-referrer"
+                      />
+                    </div>
+                  </div>
+                  <figcaption class="editorial-caption">
+                    <strong>Above:</strong> Wood-fired BBQ Chicken Pizza &amp; bamboo-steamed Chicken Dim Sums
+                  </figcaption>
+                </figure>
+
+                <figure class="editorial-figure reveal reveal--delay-1">
+                  <div class="frame-double">
+                    <div class="frame-double__inner frame-double__inner--3x4">
+                      <img
+                        src="./assets/images/craft-cocktails.jpg"
+                        alt="Signature crimson coupe cocktail garnished with lime wheels at BellaVista Skybar"
+                        width="1000"
+                        height="1500"
+                        loading="lazy"
+                        referrerpolicy="no-referrer"
+                      />
+                    </div>
+                  </div>
+                  <figcaption class="editorial-caption">
+                    <strong>Above:</strong> Signature Skybar coupe pours crafted with fresh citrus
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skybar-feature" aria-label="BellaVista spaces and seating">
+        <img
+          class="skybar-feature__bg"
+          data-space-bg
+          src="./assets/images/skybar-night-sign.jpg"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+        />
+        <div class="skybar-feature__scrim" aria-hidden="true"></div>
+
+        <div class="container">
+          <div class="skybar-feature__grid">
+            <div class="reveal">
+              <p class="kicker kicker--ivory">6th Floor · Narang Towers</p>
+              <h2 class="skybar-feature__headline">Take refuge with a warming cup of chai, a twilight cocktail or a full skybar feast</h2>
+              <p class="skybar-feature__note">
+                Four distinct settings under one open roof—each tuned to the shifting rhythm of Nagpur from midday calm to midnight buzz.
+              </p>
+              <a class="arrow-link arrow-link--ivory" href="./html/story.html">
+                <span>Explore our spaces</span>
+                <svg viewBox="0 0 54 12" fill="none" aria-hidden="true">
+                  <path d="M1 6H52M52 6L46 1M52 6L46 11M4 3L1 6L4 9" stroke="currentColor" stroke-width="1.2" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="spaces-list reveal reveal--delay-1">
+              <p class="kicker kicker--ivory">Seating Spaces</p>
+              <ul class="spaces-list__items" data-spaces-list>
+                <li><button type="button" class="spaces-list__btn is-active" data-space-id="rooftop-skybar" aria-pressed="true">Rooftop Skybar</button></li>
+                <li><button type="button" class="spaces-list__btn" data-space-id="indoor-lounge" aria-pressed="false">Indoor Cafe Lounge</button></li>
+                <li><button type="button" class="spaces-list__btn" data-space-id="sunset-deck" aria-pressed="false">West Sunset Deck</button></li>
+                <li><button type="button" class="spaces-list__btn" data-space-id="private-cabanas" aria-pressed="false">Private Terrace Cabanas</button></li>
+              </ul>
+              <p class="space-detail-caption" data-space-caption>
+                Perched six stories above Palm Road with open-air lantern-lit marble tables, swaying palms, and an uninterrupted sweep of Civil Lines. (2–12 Guests · Twilight cocktails &amp; city views)
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="carousel-section">
+        <div class="container">
+          <div class="carousel-head">
+            <div>
+              <p class="kicker">From the Kitchen &amp; Bar</p>
+              <h2 class="carousel-head__title">A selection of our most-loved plates and pours</h2>
+            </div>
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous dishes">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10.5 3L5.5 8L10.5 13" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </button>
+              <button type="button" class="carousel-btn" data-carousel-next aria-label="Next dishes">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M5.5 3L10.5 8L5.5 13" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-track" data-carousel-track>
+            <a class="dish-card" href="./html/menu.html?category=north-indian">
+              <div class="dish-card__media frame-double">
+                <div class="frame-double__inner frame-double__inner--fill">
+                  <img src="./assets/images/north-indian-feast.jpg" alt="Old-Style Butter Chicken" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+              <div class="dish-card__meta">Tandoor &amp; North Indian · Non-Veg</div>
+              <h3 class="dish-card__title">Old-Style Butter Chicken</h3>
+              <p class="dish-card__note">Tandoor-charred chicken simmered in heirloom tomato makhani and kasuri methi.</p>
+              <span class="dish-card__price tabular-nums">₹625</span>
+            </a>
+
+            <a class="dish-card" href="./html/menu.html?category=wood-fired">
+              <div class="dish-card__media frame-double">
+                <div class="frame-double__inner frame-double__inner--fill">
+                  <img src="./assets/images/pizza-dimsums.jpg" alt="Wood-Fired BBQ Chicken Pizza" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+              <div class="dish-card__meta">Wood-Fired · Non-Veg</div>
+              <h3 class="dish-card__title">Wood-Fired BBQ Chicken Pizza</h3>
+              <p class="dish-card__note">48-hour sourdough crust with smoked chicken, caramelized onion, and buffalo mozzarella.</p>
+              <span class="dish-card__price tabular-nums">₹595</span>
+            </a>
+
+            <a class="dish-card" href="./html/menu.html?category=skybar-drinks">
+              <div class="dish-card__media frame-double">
+                <div class="frame-double__inner frame-double__inner--fill">
+                  <img src="./assets/images/craft-cocktails.jpg" alt="Nagpur Orange Smoked Negroni" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+              <div class="dish-card__meta">Skybar Cocktails · Signature</div>
+              <h3 class="dish-card__title">Nagpur Orange Smoked Negroni</h3>
+              <p class="dish-card__note">Dry botanical gin and bitter aperitivo rested with charred Nagpur mandarin peel.</p>
+              <span class="dish-card__price tabular-nums">₹695</span>
+            </a>
+
+            <a class="dish-card" href="./html/menu.html?category=small-plates">
+              <div class="dish-card__media frame-double">
+                <div class="frame-double__inner frame-double__inner--fill">
+                  <img src="./assets/images/pizza-dimsums.jpg" alt="Handcrafted Chicken Dim Sums" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+              <div class="dish-card__meta">Soups &amp; Dim Sums · Non-Veg</div>
+              <h3 class="dish-card__title">Handcrafted Chicken Dim Sums</h3>
+              <p class="dish-card__note">Six pleated dumplings steamed in bamboo with house-roasted Sichuan chilli oil.</p>
+              <span class="dish-card__price tabular-nums">₹445</span>
+            </a>
+
+            <a class="dish-card" href="./html/menu.html?category=skybar-drinks">
+              <div class="dish-card__media frame-double">
+                <div class="frame-double__inner frame-double__inner--fill">
+                  <img src="./assets/images/signature-cooler.jpg" alt="Civil Lines Rosemary Spritz zero-proof botanical cooler" loading="lazy" referrerpolicy="no-referrer" />
+                </div>
+              </div>
+              <div class="dish-card__meta">Zero-Proof · Vegetarian</div>
+              <h3 class="dish-card__title">Civil Lines Botanical Cooler</h3>
+              <p class="dish-card__note">Fresh fruit infusion, crushed mint, Nagpur citrus shrub, and crisp artisanal tonic.</p>
+              <span class="dish-card__price tabular-nums">₹325</span>
+            </a>
+          </div>
+
+          <div class="section-actions">
+            <a class="btn btn--secondary" href="./html/menu.html">Explore full menu ledger</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="accolades-section">
+        <div class="container">
+          <div class="accolades-grid">
+            <div class="reveal">
+              <div class="rule-double" aria-hidden="true"></div>
+              <p class="kicker">Civil Lines · Nagpur</p>
+              <h2 class="accolades-heading">A skyline address guests return to</h2>
+              <p class="accolades-intro">
+                Recognized across Nagpur’s dining guides for breezy evening hospitality, panoramic rooftop views, and an unhurried table culture that stretches well past midnight.
+              </p>
+              <a class="btn btn--secondary" href="./html/visit.html">Hours &amp; directions</a>
+            </div>
+
+            <div class="accolades-cards reveal reveal--delay-1">
+              <div class="accolade-card">
+                <div class="accolade-card__label">Guest Rating</div>
+                <div class="accolade-card__metric tabular-nums">4.2 / 5</div>
+                <p class="accolade-card__copy">Across 849+ Google reviews, Zomato, and EazyDiner diners in Nagpur.</p>
+              </div>
+              <div class="accolade-card">
+                <div class="accolade-card__label">Elevation</div>
+                <div class="accolade-card__metric">6th Floor</div>
+                <p class="accolade-card__copy">Narang Towers, Palm Road — overlooking the green canopy of Civil Lines.</p>
+              </div>
+              <div class="accolade-card">
+                <div class="accolade-card__label">Late-Night Service</div>
+                <div class="accolade-card__metric tabular-nums">12 PM – 1 AM</div>
+                <p class="accolade-card__copy">Open daily from midday coffee to midnight skybar pours.</p>
+              </div>
+              <div class="accolade-card">
+                <div class="accolade-card__label">Community</div>
+                <div class="accolade-card__metric">@bellavistacafenagpur</div>
+                <p class="accolade-card__copy">Live music announcements, sunset snapshots, and seasonal menus on Instagram.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter-section" aria-label="BellaVista newsletter invitation">
+        <div class="newsletter-media">
+          <img
+            src="./assets/images/interior-lounge.jpg"
+            alt="Geometric tile floor, warm ochre booths, and glowing pendant globes inside BellaVista Indoor Cafe Lounge"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="newsletter-media__overlay">
+            <span class="kicker kicker--ivory">From Civil Lines with Love</span>
+            <p class="newsletter-media__stamp">“Evenings worth lingering over”</p>
+            <span class="newsletter-media__meta">Narang Towers · Palm Road · Nagpur</span>
+          </div>
+        </div>
+
+        <div class="rule-stack-vertical" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="newsletter-panel">
+          <p class="kicker">The Skybar Dispatch</p>
+          <h2 class="newsletter-panel__title">Subscribe to the BellaVista letter</h2>
+          <p class="newsletter-panel__desc">
+            First word on acoustic rooftop nights, seasonal Nagpur winter menus, and private cabana tastings—dispatched occasionally to your inbox.
+          </p>
+
+          <form data-newsletter-form novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label class="form-label" for="nl-first">First name</label>
+                <input class="form-input" id="nl-first" name="firstName" type="text" placeholder="For us to know you better" autocomplete="given-name" required />
+                <span class="form-error" data-error-for="firstName" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="nl-email">Email address</label>
+                <input class="form-input" id="nl-email" name="email" type="email" placeholder="For us to keep in touch" autocomplete="email" required />
+                <span class="form-error" data-error-for="email" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="nl-seating">Preferred setting</label>
+                <select class="form-select" id="nl-seating" name="seating">
+                  <option value="Rooftop Skybar">Rooftop Skybar (Evenings)</option>
+                  <option value="Indoor Cafe Lounge">Indoor Cafe Lounge (Afternoons)</option>
+                  <option value="West Sunset Deck">West Sunset Deck</option>
+                  <option value="Private Terrace Cabanas">Private Terrace Cabanas</option>
+                </select>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-checkbox">
+                  <input type="checkbox" name="consent" required />
+                  <span>I consent to receive occasional dispatches about live evenings, seasonal plates, and celebrations at BellaVista Cafe &amp; Skybar.</span>
+                </label>
+                <span class="form-error" data-error-for="consent" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field--full form-submit-row">
+                <button type="submit" class="btn btn--primary btn--full">Subscribe</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="confirmation-box" data-newsletter-confirm hidden>
+            <div class="confirmation-box__code">Welcome to the Dispatch</div>
+            <h3 class="confirmation-box__title">You are on the guest list</h3>
+            <p data-newsletter-msg></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 class="footer-col__heading">Visit Us</h3>
+            <ul class="footer-links--major">
+              <li><a href="./index.html">Home</a></li>
+              <li><a href="./html/menu.html">Menus</a></li>
+              <li><a href="./html/story.html">Our Story</a></li>
+              <li><a href="./html/reservations.html">Reservations</a></li>
+              <li><a href="./html/visit.html">Hours &amp; Map</a></li>
+              <li><a href="./html/reservations.html#private-events">Private Cabanas</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col__heading">Kitchen &amp; Bar</h3>
+            <ul class="footer-links">
+              <li><a href="./html/menu.html?category=small-plates">Soups &amp; Dim Sums</a></li>
+              <li><a href="./html/menu.html?category=north-indian">Tandoor &amp; North Indian</a></li>
+              <li><a href="./html/menu.html?category=wood-fired">Wood-Fired Pizzas</a></li>
+              <li><a href="./html/menu.html?category=oriental">Wok &amp; Oriental</a></li>
+              <li><a href="./html/menu.html?category=skybar-drinks">Skybar Cocktails &amp; Chai</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col__heading">Location &amp; Hours</h3>
+            <address class="footer-address">
+              6th Floor, Narang Towers<br />
+              Palm Rd, Collectors Colony<br />
+              Civil Lines, Nagpur 440001<br />
+              Maharashtra, India<br /><br />
+              Open Daily: 12:00 PM – 1:00 AM<br />
+              Desk: +91 95618 88601
+            </address>
+          </div>
+
+          <div>
+            <h3 class="footer-col__heading">Follow Us Freely</h3>
+            <ul class="footer-links">
+              <li><a href="https://www.instagram.com/bellavistacafenagpur/" target="_blank" rel="noopener noreferrer">Instagram (@bellavistacafenagpur)</a></li>
+              <li><a href="https://maps.google.com/?q=BellaVista+Cafe+%26+Skybar+Narang+Towers+Civil+Lines+Nagpur" target="_blank" rel="noopener noreferrer">Google Maps Directions</a></li>
+              <li><a href="./html/visit.html#faqs">Guest FAQs</a></li>
+              <li><a href="./html/visit.html#contact">Write to Us</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 BellaVista Cafe &amp; Skybar, Civil Lines, Nagpur.</span>
+          <div class="footer-bottom__links">
+            <a href="./html/reservations.html">Book a Table</a>
+            <span aria-hidden="true">·</span>
+            <a href="./html/menu.html">All-Day Ledger</a>
+            <span aria-hidden="true">·</span>
+            <a href="./html/visit.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" data-booking-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quick-booking-title">
+      <div class="modal-panel">
+        <div class="modal-panel__inner">
+          <div class="modal-panel__head">
+            <div>
+              <p class="kicker kicker--tight">6th Floor · Narang Towers</p>
+              <h2 class="modal-panel__title" id="quick-booking-title">Reserve a table</h2>
+            </div>
+            <button type="button" class="modal-close-btn" data-close-booking aria-label="Close reservation dialog">&times;</button>
+          </div>
+
+          <form data-quick-booking-form novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label class="form-label" for="qb-zone">Seating space</label>
+                <select class="form-select" id="qb-zone" name="zone" required>
+                  <option value="Rooftop Skybar">Rooftop Skybar (Open-Air)</option>
+                  <option value="Indoor Cafe Lounge">Indoor Cafe Lounge</option>
+                  <option value="West Sunset Deck">West Sunset Deck</option>
+                  <option value="Private Terrace Cabanas">Private Terrace Cabanas (8–24 Guests)</option>
+                </select>
+                <span class="form-error" data-error-for="zone" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="qb-date">Date</label>
+                <input class="form-input" id="qb-date" name="date" type="date" required />
+                <span class="form-error" data-error-for="date" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="qb-time">Time</label>
+                <select class="form-select" id="qb-time" name="time" required>
+                  <option value="12:30 PM">12:30 PM (Lunch)</option>
+                  <option value="2:00 PM">2:00 PM (Afternoon Cafe)</option>
+                  <option value="6:30 PM">6:30 PM (Sunset Hour)</option>
+                  <option value="8:00 PM" selected>8:00 PM (Dinner &amp; Skybar)</option>
+                  <option value="9:30 PM">9:30 PM (Evening Skybar)</option>
+                  <option value="11:00 PM">11:00 PM (Late Night)</option>
+                </select>
+                <span class="form-error" data-error-for="time" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="qb-guests">Guests</label>
+                <select class="form-select" id="qb-guests" name="guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="4" selected>4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests</option>
+                  <option value="12">12 Guests</option>
+                </select>
+                <span class="form-error" data-error-for="guests" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="qb-phone">Phone number</label>
+                <input class="form-input" id="qb-phone" name="phone" type="tel" placeholder="+91 98230 00000" required />
+                <span class="form-error" data-error-for="phone" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="qb-name">Full name</label>
+                <input class="form-input" id="qb-name" name="name" type="text" placeholder="Your full name" required />
+                <span class="form-error" data-error-for="name" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="qb-email">Email (optional)</label>
+                <input class="form-input" id="qb-email" name="email" type="email" placeholder="you@example.com" />
+                <span class="form-error" data-error-for="email" role="alert"></span>
+              </div>
+
+              <div class="form-field form-field--full form-submit-row">
+                <button type="submit" class="btn btn--primary btn--full">Confirm reservation</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="confirmation-box" data-quick-booking-confirm hidden>
+            <div class="confirmation-box__code" data-confirm-ref>Reservation Confirmed</div>
+            <h3 class="confirmation-box__title">Your table awaits</h3>
+            <p data-confirm-summary></p>
+            <div class="btn-row btn-row--modal">
+              <a class="btn btn--primary" href="./html/reservations.html">View my bookings</a>
+              <button type="button" class="btn btn--secondary" data-quick-booking-reset>Book another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

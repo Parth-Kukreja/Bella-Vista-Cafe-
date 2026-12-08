@@ -1,0 +1,16 @@
+{
+  "name": "bellavista-cafe-skybar",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "clean": "rm -rf dist",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test js/logic.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

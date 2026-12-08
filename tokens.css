@@ -1,0 +1,72 @@
+/* ==========================================================================
+   BellaVista Cafe & Skybar — Design Tokens (Dishoom Editorial System)
+   ========================================================================== */
+
+:root {
+  /* Color Palette — 60% Parchment Canvas / 30% Surfaces / 10% Ink & Brass Accent */
+  --bg-parchment: #f0ece0;
+  --bg-paper-alt: #e6e0cf;
+  --bg-ivory: #fffdf9;
+  --bg-cinema: #141413;
+  --bg-cinema-elevated: #1e1e1c;
+
+  --ink-charcoal: #353839;
+  --ink-deep: #1f2122;
+  --ink-secondary: #585c5e;
+  --ink-muted: #b5b0a0;
+  --ink-ivory: #fffdf9;
+  --ink-ivory-soft: rgba(255, 253, 249, 0.84);
+
+  --accent-brass: #8f602b;
+  --accent-brass-light: #c89a5b;
+  --accent-terracotta: #8c3f2b;
+  --status-open: #2d5a3d;
+  --status-error: #8f2d26;
+
+  /* Borders & Hairlines */
+  --rule-strong: #353839;
+  --rule-subtle: rgba(53, 56, 57, 0.22);
+  --rule-ivory: rgba(255, 253, 249, 0.26);
+
+  /* Typography — Strict 2-Font Editorial Pairing */
+  --font-serif: 'Playfair Display', Georgia, Cambria, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.375rem;     /* 22px */
+  --text-2xl: clamp(1.65rem, 2.5vw, 2.25rem);
+  --text-3xl: clamp(2rem, 3.3vw, 2.95rem);
+  --text-hero: clamp(2.15rem, 4.1vw, 3.55rem);
+
+  /* Layout & Spacing */
+  --container-max: 1320px;
+  --container-narrow: 960px;
+  --container-pad: clamp(1.25rem, 3.5vw, 3rem);
+  --header-height: 80px;
+  --section-space: clamp(4rem, 7vw, 6.75rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 160ms;
+  --dur-med: 420ms;
+  --dur-slow: 720ms;
+
+  /* Radii */
+  --radius-sharp: 0px;
+  --radius-cinema: 6px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-modal: 0 24px 64px rgba(20, 20, 19, 0.36);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --header-height: 64px;
+  }
+}

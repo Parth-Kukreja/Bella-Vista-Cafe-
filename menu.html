@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menus | BellaVista Cafe &amp; Skybar — Civil Lines, Nagpur</title>
+    <meta name="description" content="Explore the BellaVista Cafe &amp; Skybar all-day menu ledger: North Indian grills, wood-fired sourdough pizzas, handmade dim sums, and Nagpur citrus skybar cocktails." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/base.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/sections.css" />
+  </head>
+  <body>
+    <header class="site-header site-header--solid" data-site-header>
+      <div class="site-header__inner">
+        <div>
+          <button type="button" class="mobile-menu-btn" data-mobile-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+            <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+              <path d="M0 1H20M0 7H20M0 13H20" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <span>Menu</span>
+          </button>
+          <nav class="header-nav" aria-label="Primary navigation">
+            <a class="header-nav__link" href="./menu.html" aria-current="page">Menus</a>
+            <a class="header-nav__link" href="./story.html">Story</a>
+            <a class="header-nav__link" href="./visit.html">Visit</a>
+            <a class="header-nav__link" href="./reservations.html">Reservations</a>
+          </nav>
+        </div>
+
+        <a class="brand-wordmark" href="../index.html" aria-label="BellaVista Cafe and Skybar Home">BellaVista</a>
+
+        <div class="header-actions">
+          <button type="button" class="header-book-btn" data-open-booking>Book a table</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer aria-hidden="true">
+      <div class="mobile-drawer__top">
+        <span class="brand-wordmark">BellaVista</span>
+        <button type="button" class="mobile-drawer__close" data-mobile-menu-close aria-label="Close navigation menu">Close</button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+        <a class="mobile-drawer__link" href="../index.html">Home</a>
+        <a class="mobile-drawer__link" href="./menu.html" aria-current="page">Menus</a>
+        <a class="mobile-drawer__link" href="./story.html">Our Story</a>
+        <a class="mobile-drawer__link" href="./reservations.html">Reservations</a>
+        <a class="mobile-drawer__link" href="./visit.html">Visit &amp; Hours</a>
+      </nav>
+      <div class="mobile-drawer__meta">
+        <p>6th Floor, Narang Towers, Palm Rd, Civil Lines, Nagpur</p>
+        <p>Open daily · 12:00 PM – 1:00 AM</p>
+      </div>
+    </div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="rule-double" aria-hidden="true"></div>
+          <p class="kicker">All-Day Cafe &amp; Evening Skybar Ledger</p>
+          <h1 class="page-hero__title">The Kitchen &amp; Bar</h1>
+          <p class="page-hero__lead">
+            Charcoal-roasted North Indian classics, bamboo-steamed dim sums, 48-hour sourdough pizzas, and Nagpur citrus pours. Filter by course or dietary preference and build a table shortlist before you arrive.
+          </p>
+        </div>
+      </section>
+
+      <div class="menu-toolbar">
+        <div class="container">
+          <div class="menu-toolbar__inner">
+            <div class="menu-tabs" role="tablist" aria-label="Menu categories" data-menu-tabs></div>
+
+            <div class="menu-filters">
+              <div class="diet-segmented" role="group" aria-label="Dietary filter">
+                <button type="button" class="diet-btn" data-diet-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="diet-btn" data-diet-filter="veg" aria-pressed="false">Veg</button>
+                <button type="button" class="diet-btn" data-diet-filter="non-veg" aria-pressed="false">Non-Veg</button>
+              </div>
+              <label class="sr-only" for="menu-search">Search dishes and drinks</label>
+              <input id="menu-search" class="menu-search" type="search" placeholder="Search butter chicken, pizza..." data-menu-search />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="container">
+        <div class="menu-count" data-menu-count></div>
+
+        <div class="menu-layout">
+          <div data-menu-ledger></div>
+
+          <aside class="shortlist-panel" aria-label="Table shortlist">
+            <div class="shortlist-panel__inner">
+              <div class="shortlist-head">
+                <h2 class="shortlist-head__title">Table Shortlist</h2>
+                <span class="tabular-nums shortlist-head__count" data-shortlist-count>0 items</span>
+              </div>
+              <p class="shortlist-intro">
+                Save plates and pours to estimate your evening or pre-fill your reservation notes.
+              </p>
+
+              <p data-shortlist-empty class="shortlist-empty">
+                No dishes added yet. Select “Add to table shortlist” beside any dish.
+              </p>
+
+              <ul class="shortlist-list" data-shortlist-items></ul>
+
+              <div class="shortlist-total">
+                <span>Estimated total</span>
+                <span class="tabular-nums" data-shortlist-total>₹0</span>
+              </div>
+
+              <div class="btn-stack">
+                <a class="btn btn--primary btn--full" href="./reservations.html">Reserve with shortlist</a>
+                <button type="button" class="btn btn--secondary btn--full" data-shortlist-clear hidden>Clear shortlist</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h3 class="footer-col__heading">Visit Us</h3>
+            <ul class="footer-links--major">
+              <li><a href="../index.html">Home</a></li>
+              <li><a href="./menu.html">Menus</a></li>
+              <li><a href="./story.html">Our Story</a></li>
+              <li><a href="./reservations.html">Reservations</a></li>
+              <li><a href="./visit.html">Hours &amp; Map</a></li>
+              <li><a href="./reservations.html#private-events">Private Cabanas</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__heading">Kitchen &amp; Bar</h3>
+            <ul class="footer-links">
+              <li><a href="./menu.html?category=small-plates">Soups &amp; Dim Sums</a></li>
+              <li><a href="./menu.html?category=north-indian">Tandoor &amp; North Indian</a></li>
+              <li><a href="./menu.html?category=wood-fired">Wood-Fired Pizzas</a></li>
+              <li><a href="./menu.html?category=oriental">Wok &amp; Oriental</a></li>
+              <li><a href="./menu.html?category=skybar-drinks">Skybar Cocktails &amp; Chai</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-col__heading">Location &amp; Hours</h3>
+            <address class="footer-address">
+              6th Floor, Narang Towers<br />
+              Palm Rd, Collectors Colony<br />
+              Civil Lines, Nagpur 440001<br /><br />
+              Open Daily: 12:00 PM – 1:00 AM
+            </address>
+          </div>
+          <div>
+            <h3 class="footer-col__heading">Follow Us Freely</h3>
+            <ul class="footer-links">
+              <li><a href="https://www.instagram.com/bellavistacafenagpur/" target="_blank" rel="noopener noreferrer">Instagram (@bellavistacafenagpur)</a></li>
+              <li><a href="./visit.html#faqs">Guest FAQs</a></li>
+              <li><a href="./visit.html#contact">Write to Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 BellaVista Cafe &amp; Skybar, Civil Lines, Nagpur.</span>
+          <div class="footer-bottom__links">
+            <a href="./reservations.html">Book a Table</a>
+            <span aria-hidden="true">·</span>
+            <a href="./visit.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" data-booking-modal aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quick-booking-title">
+      <div class="modal-panel">
+        <div class="modal-panel__inner">
+          <div class="modal-panel__head">
+            <div>
+              <p class="kicker kicker--tight">6th Floor · Narang Towers</p>
+              <h2 class="modal-panel__title" id="quick-booking-title">Reserve a table</h2>
+            </div>
+            <button type="button" class="modal-close-btn" data-close-booking aria-label="Close reservation dialog">&times;</button>
+          </div>
+          <form data-quick-booking-form novalidate>
+            <div class="form-grid">
+              <div class="form-field form-field--full">
+                <label class="form-label" for="qb-zone">Seating space</label>
+                <select class="form-select" id="qb-zone" name="zone" required>
+                  <option value="Rooftop Skybar">Rooftop Skybar (Open-Air)</option>
+                  <option value="Indoor Cafe Lounge">Indoor Cafe Lounge</option>
+                  <option value="West Sunset Deck">West Sunset Deck</option>
+                  <option value="Private Terrace Cabanas">Private Terrace Cabanas</option>
+                </select>
+                <span class="form-error" data-error-for="zone" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="qb-date">Date</label>
+                <input class="form-input" id="qb-date" name="date" type="date" required />
+                <span class="form-error" data-error-for="date" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="qb-time">Time</label>
+                <select class="form-select" id="qb-time" name="time" required>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="6:30 PM">6:30 PM</option>
+                  <option value="8:00 PM" selected>8:00 PM</option>
+                  <option value="9:30 PM">9:30 PM</option>
+                  <option value="11:00 PM">11:00 PM</option>
+                </select>
+                <span class="form-error" data-error-for="time" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="qb-guests">Guests</label>
+                <select class="form-select" id="qb-guests" name="guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="4" selected>4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests</option>
+                </select>
+                <span class="form-error" data-error-for="guests" role="alert"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="qb-phone">Phone number</label>
+                <input class="form-input" id="qb-phone" name="phone" type="tel" placeholder="+91 98230 00000" required />
+                <span class="form-error" data-error-for="phone" role="alert"></span>
+              </div>
+              <div class="form-field form-field--full">
+                <label class="form-label" for="qb-name">Full name</label>
+                <input class="form-input" id="qb-name" name="name" type="text" placeholder="Your full name" required />
+                <span class="form-error" data-error-for="name" role="alert"></span>
+              </div>
+              <div class="form-field form-field--full">
+                <button type="submit" class="btn btn--primary btn--full">Confirm reservation</button>
+              </div>
+            </div>
+          </form>
+          <div class="confirmation-box" data-quick-booking-confirm hidden>
+            <div class="confirmation-box__code" data-confirm-ref>Reservation Confirmed</div>
+            <h3 class="confirmation-box__title">Your table awaits</h3>
+            <p data-confirm-summary></p>
+            <div class="btn-row btn-row--modal">
+              <a class="btn btn--primary" href="./reservations.html">View my bookings</a>
+              <button type="button" class="btn btn--secondary" data-quick-booking-reset>Book another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="../js/app.js"></script>
+    <script type="module" src="../js/menu-page.js"></script>
+  </body>
+</html>
